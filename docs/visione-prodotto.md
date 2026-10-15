@@ -4,7 +4,7 @@ Effea Immobiliare è uno spazio unico per studiare, sviluppare e seguire investi
 
 ## Esperienza e obiettivo
 
-Il prodotto deve aiutare a rispondere a quattro domande: che cosa sto valutando, quanto richiede, come procede e quale risultato posso aspettarmi dalle mie ipotesi? L’interfaccia prende ispirazione dalla chiarezza di Airbnb e Apple: fotografie ampie, gerarchia leggibile, spazi generosi, navigazione semplice e dettagli disponibili quando servono. La direzione visiva attuale usa grigi neutri e grafite, contrasti morbidi, cifre monospaziate e indicatori compatti di capitale, con pochi accenti di stato. Non replica marchi o schermate esistenti.
+Il prodotto deve aiutare a rispondere a quattro domande: che cosa sto valutando, quanto richiede, come procede e quale risultato posso aspettarmi dalle mie ipotesi? L’interfaccia prende ispirazione dalla chiarezza di Airbnb e Apple: fotografie ampie, gerarchia leggibile, spazi generosi, navigazione semplice e dettagli disponibili quando servono. La direzione visiva attuale usa superfici chiare e grigi neutri, testi grafite e contrasti morbidi, cifre monospaziate e indicatori compatti di capitale, con pochi accenti di stato. Non replica marchi o schermate esistenti.
 
 Ogni opportunità diventa un progetto con identità, ubicazione, strategia, stato, dati economici, documenti, note e attività. La vista portafoglio permette di confrontare progetti in ricerca, in valutazione, in sviluppo, operativi, conclusi o archiviati.
 

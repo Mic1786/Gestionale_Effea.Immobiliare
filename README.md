@@ -1,6 +1,6 @@
 # Effea Immobiliare
 
-Prima versione navigabile di uno spazio personale per investimenti immobiliari, con stile neutro grafite. Il marchio e il logo sono stati forniti dall’utente.
+Prima versione navigabile di uno spazio personale per investimenti immobiliari, con stile chiaro e neutro. Il marchio e il logo sono stati forniti dall’utente.
 
 ## Cosa funziona
 
@@ -39,3 +39,7 @@ Limiti del prototipo: 200 progetti, 500 costi e attività per progetto, 100 cont
 Archivio online, autenticazione applicativa, permessi e collaborazione, documenti allegati, consuntivi e ricavi ricorrenti, versioni di scenario, calendario, confronto tra strategie, business plan esteso e integrazione con Gestolo sulla base delle API effettivamente disponibili.
 
 La [visione di prodotto](docs/visione-prodotto.md) definisce flusso, moduli, modello dati e roadmap.
+
+## Identità visiva aggiornata
+
+Tema chiaro neutro definito in `dist/light.css`, caricato dopo i fogli precedenti. Logo trasparente rielaborato per maggiore definizione, con originale conservato e PNG di esportazione con lato lungo di 3840 pixel. Il logo rielaborato presenta lievi differenze rispetto all’originale nei dettagli e nello spessore dei caratteri; non è un file vettoriale. Procedura e prompt in [design/logo-processing.md](design/logo-processing.md).

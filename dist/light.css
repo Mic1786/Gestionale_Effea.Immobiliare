@@ -1,0 +1,310 @@
+/* Effea Immobiliare — a light, neutral workspace. Load after business.css. */
+:root {
+  --bg: #f2f3f4;
+  --surface: #fff;
+  --ink: #252c33;
+  --muted: #6b737d;
+  --line: #dfe3e7;
+  --coral: #263440;
+  --coral-light: #edf0f3;
+  --green: #48735e;
+  --green-light: #edf5ef;
+  --amber: #946d25;
+  --red: #a85048;
+  color-scheme: light;
+  background: var(--bg);
+  color: var(--ink);
+}
+body, .app-shell { background: var(--bg); color: var(--ink); }
+body { max-width: 100%; overflow-x: hidden; }
+button:focus-visible, a:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible { outline-color: #7b91a275; }
+::selection { background: #d4dee6; color: #34414c; }
+
+/* A quiet navigation rail with the complete transparent identity. */
+.sidebar { background: #f9fafb; border-color: #dfe3e7; color: var(--ink); }
+.sidebar .brand {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+}
+.brand img { object-fit: contain; }
+.brand-dot { color: #53616c; }
+.brand-mark, .brand-mark:after { border-color: #546678; }
+.workspace-switch { background: #fff; border-color: #dfe3e7; color: #34414c; }
+.workspace-switch:hover { background: #f0f3f5; }
+.workspace-switch small, .profile small, .chevrons { color: #6b737d; }
+.workspace-avatar { background: #e9edf0; color: #53616c; }
+.nav-label { color: #6b737d; }
+.sidebar .nav-item { color: #53616c; border-color: transparent; }
+.sidebar .nav-item:hover { color: #34414c; background: #edf0f3; }
+.sidebar .nav-item.active { color: #263440; background: #e7ecf0; border-color: #d9e1e7; }
+.nav-count { color: #53616c; background: #edf0f3; }
+.sidebar .nav-item.active .nav-count { background: #f7f9fb; }
+.soon-dot { background: #adb5bd; }
+.workspace-note { background: #f0f3f5; border-color: #e0e5e9; }
+.workspace-note strong, .workspace-note button { color: #53616c; }
+.workspace-note p { color: #6b737d; }
+.tiny-spark, .workspace-note button span { color: #6b737d; }
+.profile { border-color: #dfe3e7; color: #53616c; }
+.profile > span:last-child { color: #6b737d; }
+.profile-avatar, .top-avatar { background: #e0e7ec; color: #53616c; }
+
+/* The workspace is soft gray; cards and controls stay white. */
+.topbar { background: #f9fafb; border-color: #dfe3e7; }
+.breadcrumb, .local-status { color: #6b737d; }
+.breadcrumb b { color: #53616c; }
+.crumb-slash { color: #6b737d; }
+.local-status i { background: #719480; }
+.icon-btn:hover { background: #e9eef2; }
+.icon-btn svg { color: #6b737d; }
+.notification-dot { background: #af8747; border-color: #f9fafb; }
+.eyebrow, .page-intro p, .page-subtitle { color: #6b737d; }
+.eyebrow .sun { color: #6b737d; }
+.btn { background: #fff; border-color: #d6dde3; color: #53616c; }
+.btn:hover { background: #edf1f4; border-color: #cbd5de; }
+.btn.primary, .btn.dark {
+  background: #263440;
+  border-color: #263440;
+  color: #fff;
+  box-shadow: 0 2px 4px #2634400c;
+}
+.btn.primary:hover, .btn.dark:hover { background: #354958; border-color: #354958; }
+.btn.ghost { background: transparent; border-color: transparent; color: #53616c; }
+.btn.ghost:hover { background: #e7edf1; }
+.btn.danger { color: #a85048; background: #fcf3f1; border-color: #ebd6d2; }
+.text-link { color: #6b737d; }
+.text-link:hover { color: #263440; }
+.count-tag { border-color: #d6dfe5; color: #6b737d; }
+.pill { color: #6b737d; }
+.pill:hover { background: #fff; }
+.pill.active { background: #fff; border-color: #d6dfe5; color: #34414c; box-shadow: 0 1px 3px #26344004; }
+.pill .num { color: #6b737d; }
+.search input { background: #fff; border-color: #d9e0e6; color: #34414c; }
+.search svg, .search input::placeholder { color: #6b737d; }
+.view-switch { border-color: #d9e0e6; background: #e9edf1; }
+.view-switch button { color: #6b737d; }
+.view-switch button.active { background: #fff; color: #53616c; box-shadow: 0 1px 3px #26344008; }
+
+/* Financial figures retain their tabular mono typography. */
+.metrics { background: #fff; border-color: #dfe3e7; box-shadow: 0 2px 4px #26344002; }
+.metric { border-right-color: #e4e8ec; }
+.metric-top { color: #6b737d; }
+.metric-value { color: #34414c; }
+.metric-value .unit { color: #6b737d; }
+.metric-foot { color: #6b737d; }
+.metric-foot .green { color: #4f7b62; }
+.project-card, .report-card, .person-card, .panel, .scenario-card {
+  background: #fff;
+  border-color: #dfe3e7;
+  color: #252c33;
+}
+.project-card:hover { box-shadow: 0 10px 27px #3144540c; }
+.card-cover, .report-cover, .detail-hero { background: #e6ebef; }
+.card-cover img, .report-cover img, .detail-hero img { filter: none; }
+.phase-badge { color: #4c725e; background: #fffffff2; border-color: #ffffffab; box-shadow: 0 1px 3px #2634400a; }
+.phase-badge i { background: #6d967d; }
+.phase-badge.development { color: #8c6b34; }
+.phase-badge.development i { background: #b18d4e; }
+.favorite { background: #fffffff0; color: #6b737d; border-color: #ffffffab; }
+.favorite.on { color: #a8833e; }
+.favorite.on svg { fill: #a8833e; stroke: #a8833e; }
+.card-location, .card-meta, .strategy-tag { color: #6b737d; }
+.card-meta i { color: #6b737d; }
+.card-numbers { border-color: #e8ecef; }
+.card-numbers label { color: #6b737d; }
+.card-numbers strong { color: #34414c; }
+.card-numbers .return { color: #507a63; }
+.card-footer, .project-list .card-footer { border-color: #e5e9ed; color: #6b737d; }
+.card-footer .text-link { color: #6b737d; }
+.mini-avatar { background: #dfe9e3; color: #6a8273; border-color: #fff; }
+.mini-avatar:nth-child(2) { background: #eee7dc; color: #968467; }
+.mini-avatar:nth-child(3) { background: #e0e7ee; color: #6b737d; }
+
+/* Panels, task lists and project details. */
+.panel-description, .subtle, .fine-print, .metric-info, .project-scope { color: #6b737d; }
+.donut-center span, .legend-row, .budget-total { color: #6b737d; }
+.donut-center strong, .legend-row strong { color: #53616c; }
+.budget-total { border-color: #e5e9ed; }
+.legend-dot { background: #778d9f; }
+.donut circle:nth-child(1) { stroke: #778d9f; }
+.donut circle:nth-child(2) { stroke: #adbcca; }
+.donut circle:nth-child(3) { stroke: #dce3e9; }
+.legend-row:nth-child(1) .legend-dot { background: #778d9f !important; }
+.legend-row:nth-child(2) .legend-dot { background: #adbcca !important; }
+.legend-row:nth-child(3) .legend-dot { background: #dce3e9 !important; }
+.task-row { border-color: #e7ebee; }
+.task-checkbox { border-color: #cbd5dc; background: #fff; }
+.task-checkbox.done { background: #70947d; border-color: #70947d; color: #fff; }
+.task-copy small, .task-due { color: #6b737d; }
+.task-due.overdue { color: #ad6258; }
+.task-due.today { color: #9b7839; background: #f7f0e3; }
+.task-row.complete .task-copy strong { color: #6b737d; }
+.app-footer { color: #6b737d; }
+.app-footer > span:first-child { color: #6b737d; }
+.app-footer > span:first-child span { color: #6b737d; }
+.empty-state { background: #fafbfc; border-color: #cbd6de; color: #6b737d; }
+.empty-state h3 { color: #53616c; }
+.stage-column { background: #e9edf0; border-color: #dce3e8; }
+.stage-column > h3 { color: #6b737d; }
+.detail-tabs { border-color: #d7dfe5; }
+.detail-tab { color: #6b737d; }
+.detail-tab.active { color: #263440; border-bottom-color: #263440; }
+.detail-labels dt { color: #6b737d; }
+.cost-progress { color: #6b737d; }
+.cost-progress strong { color: #53616c; }
+.progress-track { background: #e7edf1; }
+.progress-fill { background: #879cab; }
+.note-editor { background: #f9fbfc; border-color: #dce3e8; color: #53616c; }
+.financial-box { background: #f1f6f3; border-color: #dce7df; }
+.financial-box label, .financial-box p { color: #748b7b; }
+.financial-box strong { color: #50775e; }
+.financial-box.negative { background: #fbf2ef; border-color: #edd8d2; }
+.financial-box.negative strong { color: #ab6357; }
+.formula { color: #6b737d; background: #f4f7f9; border-color: #dfe7ec; }
+
+/* Tables, scenarios and editable inputs. */
+th { color: #6b737d; border-color: #dde5ea; }
+td { color: #53616c; border-color: #e7edf1; }
+td strong { color: #53616c; }
+.table-total { background: #f5f8fa; }
+.category { color: #6b737d; background: #edf2f5; }
+.paid-badge { color: #577c63; }
+.unpaid-badge { color: #a0874e; }
+.scenario-control { background: #f1f5f8; border-color: #dce5ec; }
+.scenario-control label { color: #6b737d; }
+.scenario-control input { accent-color: #526f84; }
+.scenario-control output { color: #53616c; }
+.scenario-card.selected { background: #f1f5f8; border-color: #9dafbd; }
+.scenario-card h3, .scenario-card > small { color: #6b737d; }
+.scenario-card > strong { color: #4f7861; }
+.scenario-card dt { color: #6b737d; }
+.scenario-card dd { color: #53616c; }
+.field label { color: #6b737d; }
+.field input, .field textarea, .field select {
+  background: #fbfcfd;
+  border-color: #d8e2e9;
+  color: #53616c;
+  color-scheme: light;
+}
+.field input::placeholder, .field textarea::placeholder { color: #6b737d; }
+.field small, .input-prefix span { color: #6b737d; }
+.form-divider { color: #53616c; border-color: #dfe6eb; }
+
+/* A pale working grid keeps the planning canvas easy to read. */
+.site-plan {
+  background-color: #f0f4f6;
+  background-image: linear-gradient(#cbd6de60 1px, transparent 1px), linear-gradient(90deg, #cbd6de60 1px, transparent 1px);
+  border-color: #d4dfe7;
+}
+.lot-boundary { border-color: #a9b9c5; }
+.plan-road { background: #e1e8ed; border-color: #c5d2dc; color: #6b737d; }
+.plan-north { color: #6b737d; }
+.plan-block { background: #faf7f1; border-color: #bfb096; color: #958268; box-shadow: 4px 6px 0 #aebecb35; }
+.plan-block.garden { background: #d9e6d9; border-color: #b4cbb7; color: #78957c; }
+.plan-block.pool { background: #d3e7ed; border-color: #b3ced8; color: #6b737d; }
+.plan-block.selected { outline-color: #5c7e98; }
+
+/* Sharing, people, integrations, dialogs and notices. */
+.report-item p, .person-card p, .step p { color: #6b737d; }
+.person-avatar { background: #e1eaf0; color: #6b737d; }
+.integration-banner { background: #eef3f6; border-color: #d7e2e9; }
+.integration-banner p { color: #6b737d; }
+.integration-logo { background: #fff; color: #6b737d; border-color: #d3e0e9; box-shadow: 0 3px 10px #35567405; }
+.integration-logo:last-child { color: #6c8e79; }
+.effea-integration { background: transparent; border-color: transparent; border-radius: 0; box-shadow: none; }
+.integration-status { background: #fff; border-color: #d2e0e9; color: #6b737d; }
+.step-number { background: #edf3f6; border-color: #d6e3eb; color: #6b737d; }
+.read-only-banner { background: #edf3f7; border-color: #d2e0e9; color: #6b737d; }
+.share-option { border-color: #d7e3eb; background: #fff; }
+.share-option:hover { background: #f2f7fa; }
+.share-option > svg { color: #6b737d; }
+.share-option small { color: #6b737d; }
+.info-box { background: #edf4f8; color: #6b737d; border-color: #d6e4ed; }
+.share-link-box { background: #f5f9fb; border-color: #d7e4ed; color: #6b737d; }
+.notice { background: #faf5e9; border-color: #eadfca; color: #a08754; }
+.delete-project { color: #ac7267; }
+.risk-negative { color: #a85e54 !important; }
+.persistence-warning .local-status { color: #a38249; }
+dialog { background: #fff; color: #252c33; border-color: #d6e1e8; box-shadow: 0 30px 100px #233e5229; }
+dialog::backdrop { background: #31495b42; backdrop-filter: blur(6px); }
+.modal-head, .modal-foot { border-color: #dfe7ed; }
+.modal-head p { color: #6b737d; }
+.modal-foot { background: #f7fafc; }
+#toast { background: #fff; border-color: #cad9e4; color: #53616c; box-shadow: 0 8px 35px #233e521c; }
+.popover, .business-popover { background: #fff; color: #53616c; border-color: #cddde8; box-shadow: 0 12px 35px #233e521a; }
+.chart-row-top { color: #6b737d; }
+.chart-row-top strong { color: #50745e; }
+.chart-key { color: #6b737d; }
+.chart-key i { background: #879cab; }
+.chart-key span:last-child i { background: #dce6ec; }
+.horizontal-chart .progress-fill + .progress-fill { background: #dce6ec !important; }
+
+/* Capital controls stay light, with color reserved for usage thresholds. */
+.capital-monitor {
+  --monitor-accent: #566b7c;
+  --monitor-track: #d9e2e9;
+  background: #fff;
+  border-color: #d9e3eb;
+  color: #53616c;
+}
+.capital-monitor.amber, .usage-badge.amber { --monitor-accent: #a47e33; }
+.capital-monitor.over, .usage-badge.over { --monitor-accent: #b66359; }
+.monitor-header .text-link { color: #6b737d; }
+.monitor-header .text-link:hover { color: #53616c; }
+.monitor-percent { color: var(--monitor-accent); }
+.monitor-ratio { color: #6b737d; }
+.monitor-ratio strong { color: #53616c; }
+.monitor-ratio small { color: #6b737d; }
+.usage-badge {
+  --monitor-accent: #566b7c;
+  background: #f9fbfc;
+  border-color: #d6e2eb;
+  color: var(--monitor-accent);
+}
+.usage-ring { background: conic-gradient(var(--monitor-accent) 0deg var(--usage), #dce5ec var(--usage) 360deg); }
+.usage-ring::after { background: #f9fbfc; }
+.monitor-line > span { color: #6b737d; }
+.monitor-line > strong, .monitor-line > div strong { color: #53616c; }
+.monitor-line > small { color: #6b737d; }
+.monitor-line > div small { color: #6b737d; }
+.monitor-caption { color: #6b737d; }
+.monitor-warning, .monitor-line > strong.risk-negative { color: #b46b60 !important; }
+.monitor-total { border-color: #dce6ed; color: #6b737d; }
+.monitor-total strong { color: #53616c; }
+.usage-control:hover .usage-badge, .usage-control[aria-expanded="true"] .usage-badge { border-color: #a7bece; background: #edf4f8; }
+.usage-control:hover .usage-ring::after, .usage-control[aria-expanded="true"] .usage-ring::after { background: #edf4f8; }
+.budget-popover .capital-monitor.compact { background: #fff; border-color: #cbdde9; box-shadow: 0 16px 45px #233e5221; }
+
+/* Reports remain clean white documents on screen and on paper. */
+.report-paper { background: #fff; color: #34414c; color-scheme: light; }
+.report-paper .report-heading { border-color: #dfe7ed; }
+.report-paper p, .report-paper pre, .report-paper .subtle, .report-paper .eyebrow { color: #6b737d; }
+.report-paper th, .report-paper td { border-color: #e1e9ee; color: #53616c; }
+.report-paper th { color: #6b737d; }
+.report-paper td strong, .report-paper th strong { color: #53616c; }
+.report-paper .report-summary { background: #edf3f7; }
+.report-paper .report-summary label { color: #6b737d; }
+.report-paper .report-summary strong { color: #496f57; }
+.report-paper .risk-negative { color: #a85e54 !important; }
+.report-logo { border-radius: 0; background: transparent; }
+
+@media (max-width: 740px) {
+  .sidebar { box-shadow: 20px 0 50px #233e521c; }
+  .mobile-brand { width: 86px; background: transparent; border: 0; border-radius: 0; overflow: visible; }
+  .mobile-brand img { object-fit: contain; }
+  .topbar-right { gap: 9px; }
+  .report-paper { padding: 16px; }
+}
+@media print {
+  :root { color-scheme: light; background: #fff; color: #222; }
+  body, .app-shell, main, dialog, .modal-body, .panel, .report-paper { background: #fff !important; color: #222 !important; }
+  .sidebar, .topbar, .app-footer, .capital-monitor, .popover, .business-popover, .budget-popover { display: none !important; }
+  dialog { border: 0; box-shadow: none; }
+  .report-paper { border-radius: 0; padding: 0 !important; }
+  .report-paper p, .report-paper pre, .report-paper .subtle, .report-paper .eyebrow,
+  .report-paper th, .report-paper td, .report-paper strong { color: #222 !important; }
+  .report-paper .report-summary { background: #f0f3f5 !important; }
+  .report-paper th, .report-paper td { border-color: #d0d9e0; }
+}

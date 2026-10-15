@@ -16,3 +16,11 @@ Immagini scaricate e verificate visivamente il 15 ottobre 2026. Le fotografie so
 ## Logo Effea Immobiliare
 
 `dist/assets/effea-logo.jpg`: immagine originale fornita dall’utente (`Nuovo progetto-5.jpg`), utilizzata integralmente, mantenendo proporzioni, colori e sfondo.
+
+## Aggiornamento logo trasparente e definizione
+
+- `dist/assets/effea-logo-original.png`: PNG originale trasparente fornito dall’utente, 493 × 297 pixel.
+- `dist/assets/effea-logo-hd.png`: rielaborazione con ImageGen integrato, 1616 × 973 pixel, verificata su fondo chiaro. Preserva gli elementi e le scritte del marchio, con lievi differenze nei dettagli e negli spessori. Usata nella navigazione.
+- `dist/assets/effea-logo-4k.png`: esportazione PNG trasparente della rielaborazione, ricampionata a 3840 × 2312 pixel mantenendo le proporzioni; usata nei report e disponibile come file. La dimensione 4K di esportazione non è la risoluzione nativa generata dal modello.
+
+Prompt e procedura: `design/logo-processing.md`. La prima elaborazione, con artefatti, è stata scartata.
