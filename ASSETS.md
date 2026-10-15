@@ -12,3 +12,7 @@ Le fotografie in `dist/assets` sono immagini stock illustrative provenienti da U
 Riferimento per i termini del servizio stock: [Unsplash License](https://unsplash.com/license).
 
 Immagini scaricate e verificate visivamente il 15 ottobre 2026. Le fotografie sono conservate localmente per rendere la demo indipendente dalla disponibilità delle immagini remote.
+
+## Logo Effea Immobiliare
+
+`dist/assets/effea-logo.jpg`: immagine originale fornita dall’utente (`Nuovo progetto-5.jpg`), utilizzata integralmente, mantenendo proporzioni, colori e sfondo.

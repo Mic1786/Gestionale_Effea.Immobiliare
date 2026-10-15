@@ -1,6 +1,6 @@
-# Abita
+# Effea Immobiliare
 
-Prima versione navigabile di uno spazio personale per investimenti immobiliari, con stile neutro grafite. Il nome è provvisorio.
+Prima versione navigabile di uno spazio personale per investimenti immobiliari, con stile neutro grafite. Il marchio e il logo sono stati forniti dall’utente.
 
 ## Cosa funziona
 

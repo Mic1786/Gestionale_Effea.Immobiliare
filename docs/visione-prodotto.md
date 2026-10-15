@@ -1,6 +1,6 @@
-# Abita — visione di prodotto
+# Effea Immobiliare — visione di prodotto
 
-Nome di lavoro, da verificare prima di un uso commerciale. Abita è uno spazio unico per studiare, sviluppare e seguire investimenti immobiliari: terreni, immobili da acquistare, ristrutturazioni, locazioni, rivendite e incarichi di agenzia. Il nucleo comprende compravendita e affitto di immobili propri, oltre alla gestione di immobili altrui su incarico; per ogni progetto si distinguono titolarità e strategia. Parte dall’uso personale e prepara una futura offerta di servizio a più clienti.
+Effea Immobiliare è uno spazio unico per studiare, sviluppare e seguire investimenti immobiliari: terreni, immobili da acquistare, ristrutturazioni, locazioni, rivendite e incarichi di agenzia. Il nucleo comprende compravendita e affitto di immobili propri, oltre alla gestione di immobili altrui su incarico; per ogni progetto si distinguono titolarità e strategia. Parte dall’uso personale e prepara una futura offerta di servizio a più clienti.
 
 ## Esperienza e obiettivo
 

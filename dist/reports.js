@@ -66,7 +66,7 @@ export function filename(project) {
   const slug = projectTitle(source, '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
     .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
     .slice(0, 70).replace(/-+$/g, '') || 'progetto';
-  return `abita-${slug}`;
+  return `effea-${slug}`;
 }
 
 /** Genera una bozza leggibile; i dati del progetto entrano soltanto come testo. */
@@ -102,7 +102,7 @@ export function reportHTML(project) {
 
   return `<article class="report-paper">
     <header class="report-heading">
-      <div><p class="eyebrow">ABITA · Business plan</p><h1>Piano di investimento</h1><h2>${html(projectTitle(p, 'Nuovo progetto immobiliare'))}</h2><p>Bozza iniziale · documento del ${html(documentDate)} · fuso Europe/Rome</p></div>
+      <div><img class="report-logo" src="assets/effea-logo.jpg" alt="Effea Immobiliare" width="493" height="297"><p class="eyebrow">EFFEA IMMOBILIARE · Business plan</p><h1>Piano di investimento</h1><h2>${html(projectTitle(p, 'Nuovo progetto immobiliare'))}</h2><p>Bozza iniziale · documento del ${html(documentDate)} · fuso Europe/Rome</p></div>
       <span class="subtle">Uso personale e condivisione del progetto</span>
     </header>
     <img src="${cover(p)}" alt="Immagine di riferimento del progetto" style="display:block;width:100%;height:210px;object-fit:cover;border-radius:10px;margin-bottom:22px">
@@ -193,6 +193,6 @@ export function emailText(project) {
     'Sintesi del progetto:',
     present(p.notes, 'Sintesi da completare.'),
     '',
-    'Bozza iniziale basata sui dati inseriti in Abita. Imposte, interessi e finanziamenti esclusi salvo inserimento esplicito nei costi. Le stime non garantiscono alcun risultato.',
+    'Bozza iniziale basata sui dati inseriti in Effea Immobiliare. Imposte, interessi e finanziamenti esclusi salvo inserimento esplicito nei costi. Le stime non garantiscono alcun risultato.',
   ].join('\n');
 }

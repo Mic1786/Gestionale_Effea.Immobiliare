@@ -40,7 +40,7 @@ test('il titolo dello schema app compare in report, CSV, email e nome file', () 
   const rows = parseCSV(costsCSV(project));
   assert.ok(rows.slice(1).every(row => row[0] === project.title));
   assert.ok(emailText(project).startsWith('Progetto immobiliare: Villa sul lago\n'));
-  assert.equal(filename(project), 'abita-villa-sul-lago');
+  assert.equal(filename(project), 'effea-villa-sul-lago');
   assert.ok(reportHTML({ name: 'Progetto precedente' }).includes('Progetto precedente'));
 });
 
@@ -105,12 +105,12 @@ test('il residuo totale CSV conserva i pagamenti dovuti sulle voci non saldate',
 });
 
 test('i nomi file usano title e producono uno stem locale senza percorsi o estensioni', () => {
-  assert.equal(filename({ title: '../Attico Città & Lago.exe' }), 'abita-attico-citta-lago-exe');
-  assert.equal(filename({ title: '<script>\\../../?*' }), 'abita-script');
-  assert.equal(filename({ title: '   ' }), 'abita-progetto');
-  assert.equal(filename(null), 'abita-progetto');
+  assert.equal(filename({ title: '../Attico Città & Lago.exe' }), 'effea-attico-citta-lago-exe');
+  assert.equal(filename({ title: '<script>\\../../?*' }), 'effea-script');
+  assert.equal(filename({ title: '   ' }), 'effea-progetto');
+  assert.equal(filename(null), 'effea-progetto');
   assert.ok(filename({ title: 'a'.repeat(200) }).length <= 76);
-  assert.match(filename({ title: 'Àéî öù — Centro!' }), /^abita-[a-z0-9-]+$/);
+  assert.match(filename({ title: 'Àéî öù — Centro!' }), /^effea-[a-z0-9-]+$/);
 });
 
 test('la rivendita espone margine e ROI dell’intera operazione senza annualizzarli', () => {

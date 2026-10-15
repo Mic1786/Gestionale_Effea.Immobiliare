@@ -365,3 +365,25 @@ dialog::backdrop { background: #14161880; backdrop-filter: blur(6px); }
   .report-paper th, .report-paper td { border-color: #d0d2d4; }
   .report-paper .report-heading h1 { font-size: 24px; }
 }
+
+/* User-supplied Effea Immobiliare identity; preserve the complete original. */
+.sidebar { padding-top:22px; overflow-y:auto; }
+.sidebar .brand { display:block; width:calc(100% - 18px); max-width:182px; padding:0; margin:0 auto; border:1px solid #d8dadd; border-radius:10px; overflow:hidden; font-size:0; line-height:0; background:#fff; }
+.brand img { display:block; width:100%; height:auto; object-fit:contain; }
+.workspace-switch { margin-top:19px; margin-bottom:26px; }
+.mobile-brand { display:none; }
+.effea-integration { background:#fff; overflow:hidden; }
+.effea-integration img { width:100%; height:auto; display:block; object-fit:contain; }
+.report-logo { width:130px; height:auto; display:block; object-fit:contain; margin-bottom:13px; border-radius:4px; }
+.app-footer>span:first-child { letter-spacing:-.15px; font-size:11px; }
+@media(max-width:740px){
+ .sidebar .brand { max-width:165px; }
+ .mobile-brand { display:block; width:78px; overflow:hidden; border-radius:5px; background:#fff; line-height:0; }
+ .mobile-brand img { display:block; width:100%; height:auto; }
+ #breadcrumb { display:none; }
+ .topbar .breadcrumb { gap:9px; }
+ .topbar-right { gap:12px; }
+ .report-logo { width:112px; }
+ .app-footer>span:first-child { font-size:11px; }
+}
+@media print { .mobile-brand { display:none!important; } .report-logo { width:120px; } }
