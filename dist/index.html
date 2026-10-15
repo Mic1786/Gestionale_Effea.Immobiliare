@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f9f7">
+  <meta name="description" content="Abita è il tuo spazio per dare forma agli investimenti immobiliari: progetti, costi, scenari e nuove possibilità.">
+  <title>Abita — Workspace investimenti.</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="business.css">
+</head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" aria-label="Abita, panoramica"><span class="brand-mark">a</span>abita<span class="brand-dot">.</span></a>
+    <button class="workspace-switch" data-action="workspace"><span class="workspace-avatar">M</span><span>Il mio spazio<small>Workspace personale</small></span><span class="chevrons">⌃<br>⌄</span></button>
+    <span class="nav-label">IL TUO WORKSPACE</span>
+    <nav class="main-nav" aria-label="Menu principale">
+      <button class="nav-item active" data-page="overview"><span data-icon="grid"></span>Panoramica</button>
+      <button class="nav-item" data-page="projects"><span data-icon="home"></span>I miei progetti<span class="nav-count" id="project-count">4</span></button>
+      <button class="nav-item" data-page="numbers"><span data-icon="chart"></span>Analisi finanziaria</button>
+      <button class="nav-item" data-page="tasks"><span data-icon="check"></span>Attività e scadenze</button>
+      <button class="nav-item" data-page="team"><span data-icon="users"></span>Persone</button>
+      <button class="nav-item" data-page="reports"><span data-icon="file"></span>Report e documenti</button>
+    </nav>
+    <span class="nav-label connection-label">CONNESSIONI</span>
+    <button class="nav-item" data-page="integrations"><span data-icon="link"></span>Integrazioni<span class="soon-dot"></span></button>
+    <div class="sidebar-bottom"><div class="workspace-note"><span class="tiny-spark">✧</span><strong>Portafoglio personale</strong><p>Progetti, capitale e risultati.</p><button data-action="new">Nuova opportunità <span>↗</span></button></div><button class="profile" data-action="workspace"><span class="profile-avatar">MD</span><span>Michele<small>Spazio personale</small></span><span data-icon="settings"></span></button></div>
+  </aside>
+  <div class="app-shell">
+    <header class="topbar"><div class="breadcrumb"><button class="mobile-menu icon-btn" data-action="menu" aria-label="Apri menu"><span data-icon="menu"></span></button><span id="breadcrumb">Il mio spazio <span class="crumb-slash">/</span> <b>Panoramica</b></span></div><div class="topbar-right"><button id="usage-control" class="usage-control" data-action="budget-detail" aria-label="Mostra utilizzo del budget" aria-expanded="false" aria-controls="budget-popover"></button><span class="local-status"><i></i> Salvato sul dispositivo</span><button class="icon-btn" data-action="activity" aria-label="Mostra scadenze"><span data-icon="bell"></span><i class="notification-dot"></i></button><button class="top-avatar" data-action="workspace" aria-label="Spazio personale di Michele">M</button></div></header>
+    <div id="budget-popover" class="budget-popover" hidden></div>
+    <main id="main" tabindex="-1"></main>
+    <footer class="app-footer"><span>abita. <span>Workspace investimenti.</span></span><span>Versione iniziale <i>•</i> Dati dimostrativi modificabili</span></footer>
+  </div>
+  <dialog id="modal" aria-labelledby="modal-title"><div id="modal-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="import-file" accept="application/json,.json" hidden>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
