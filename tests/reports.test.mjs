@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { reportHTML, costsCSV, emailText, filename } from '../dist/reports.js';
-import { euro } from '../dist/finance.js';
+import { reportHTML, costsCSV, emailText, filename } from '../public/reports.js';
+import { euro } from '../public/finance.js';
 
 // Decodifica il CSV per verificare i valori risultanti, anche con righe interne.
 function parseCSV(content) {

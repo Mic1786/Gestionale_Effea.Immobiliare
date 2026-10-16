@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { calculate, portfolioMetrics, euro, percent } from '../dist/finance.js';
+import { calculate, portfolioMetrics, euro, percent } from '../public/finance.js';
 
 const saleProject = {
   strategy: 'Rivendita',
