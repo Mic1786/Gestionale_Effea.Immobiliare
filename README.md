@@ -49,12 +49,12 @@ Gli immobili, i nomi, le ubicazioni e gli importi iniziali sono dimostrativi. Le
 
 Lo schema degli spazi non è in scala e non ha georeferenziazione. Non sono inclusi CAD, catasto, vincoli, dati di mercato o verifica della fattibilità. I modelli economici sono nominali: imposte, finanziamenti e interessi vanno inseriti esplicitamente nei costi. Il ROI di rivendita riguarda l’intera operazione; locazione e gestione usano indicatori annuali. Le commissioni di gestione per terzi sono separate dai canoni del proprietario.
 
-Limiti: 30 workspace; per ciascuno, 200 progetti e 100 clienti. Ogni progetto può contenere 500 costi, 500 attività, 100 contatti, 100 elementi di schema e 15.000 caratteri di appunti. Importazioni e archivio online sono limitati a 5 MB. L’email di un cliente deve essere unica nel proprio workspace, anche dopo la revoca.
+Limiti: 30 workspace; per ciascuno, 200 progetti e 100 clienti. Ogni progetto può contenere 500 costi, 500 attività, 100 contatti, 100 elementi di schema e 15.000 caratteri di appunti. Le importazioni sono limitate a 5 MB; l’archivio online a 1,9 MB. L’email di un cliente deve essere unica nel proprio workspace, anche dopo la revoca.
 
 I link alle copie statiche di un progetto restano distinti dall’area cliente: contengono dati nel frammento URL, non si aggiornano e non assegnano accessi. Per la condivisione ordinaria con clienti usare l’area autenticata o esportare un documento.
 
 ## Identità visiva ed evoluzione
 
-Il tema chiaro è definito in `public/light.css`; `public/workspace.css` aggiunge gli stili di workspace e clienti. L’icona quadrata del marchio è usata nell’header e per browser/dispositivi. Il logo completo trasparente `public/assets/effea-logo-4k.png` misura 3840 × 2312 pixel ed è destinato ai report e agli usi in formato largo. È un’esportazione ricampionata da una rielaborazione raster, non un marchio vettoriale. File e provenienza in [ASSETS.md](ASSETS.md).
+Il tema chiaro è definito in `public/light.css`; `public/workspace.css` aggiunge gli stili di workspace e clienti. L’icona quadrata del marchio è usata per browser e dispositivi. Il logo completo trasparente `public/assets/effea-logo-4k.png` misura 3840 × 2312 pixel ed è destinato ai report e agli usi in formato largo. È un’esportazione ricampionata da una rielaborazione raster, non un marchio vettoriale. File e provenienza in [ASSETS.md](ASSETS.md).
 
 Restano da sviluppare documenti allegati, ricavi ricorrenti, consuntivi, calendario, business plan esteso e integrazione con Gestolo sulla base delle API effettivamente disponibili. La [visione di prodotto](docs/visione-prodotto.md) conserva la roadmap iniziale.

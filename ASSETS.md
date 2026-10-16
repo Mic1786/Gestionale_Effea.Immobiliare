@@ -29,11 +29,11 @@ Il [documento di elaborazione](design/logo-processing.md) conserva il prompt e l
 
 ## Icona quadrata
 
-L’icona del marchio adatta il logo allo spazio quadrato richiesto per header, scheda del browser e dispositivi, con margine e fondo chiaro per mantenerlo leggibile. L’icona è distinta dal logo completo usato nei report.
+L’icona del marchio adatta il logo allo spazio quadrato richiesto per scheda del browser e dispositivi, con margine e fondo chiaro per mantenerlo leggibile. L’icona è distinta dal logo completo usato nei report.
 
 | File in `public/assets` | Formato | Uso |
 | --- | --- | --- |
-| `effea-icon.svg` | Contenitore SVG quadrato | Header e icona principale |
+| `effea-icon.svg` | Contenitore SVG quadrato | Icona principale |
 | `favicon.svg` | SVG quadrato | Icona browser |
 | `effea-icon-32.png` | 32 × 32 px | Browser |
 | `effea-icon-64.png` | 64 × 64 px | Browser e interfaccia |
